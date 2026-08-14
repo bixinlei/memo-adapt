@@ -1,0 +1,17 @@
+# dependencies
+node_modules/
+dist/
+
+# python
+__pycache__/
+*.py[cod]
+.venv/
+
+# data & secrets
+*.db
+*.db-journal
+.env
+backend/static/avatars/*.jpg
+
+# 软著申请材料（内部文档，不入库）
+申请材料/
